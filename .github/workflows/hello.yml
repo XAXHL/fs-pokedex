@@ -14,11 +14,11 @@ jobs:
           echo "Hello World! hehehehahaha"
       - name: print date
         run: |
-	  date -I
+          date -I
       - name: list dir
         run: |
-	  ls -lah
+          ls -lah
       - name: print system name
         run: |
-	  uname -a
+          uname -a
 
