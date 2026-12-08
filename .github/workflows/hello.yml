@@ -12,3 +12,13 @@ jobs:
       - name: Say hello
         run: |
           echo "Hello World! hehehehahaha"
+      - name: print date
+        run: |
+	  date -I
+      - name: list dir
+        run: |
+	  ls -lah
+      - name: print system name
+        run: |
+	  uname -a
+
